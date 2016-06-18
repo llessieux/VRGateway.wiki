@@ -8,6 +8,7 @@ Currently it has two modes.
 * The Taiko VR Mode (using -taiko_vr command-line option)
 This mode depends on a custom PPSSPP emulator running the "Taiko no Tatsujin" game. It displays the game in a huge VR screen and a big Taiko Drum in front of it. You can use the controller to hit the drum and simulate the real thing :)
 It is far from perfect (collision detection issues) but it kind of works.
+Please update the TAIKO.INI file with the path of your PPSSPP installation. (needed to verify the keyboard configuration)
 
 * The VLC VR Mode. (using -vlc_vr command-line option and an optional -vlc_stereo_vr)
 This mode capture the output window of VLC and display it on a huge VR Screen.
