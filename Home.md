@@ -15,7 +15,7 @@ This mode capture the output window of VLC and display it on a huge VR Screen.
 When the stereo option is selected and a Side by Side 3D Movie is playing in VLC you will get a real 3D Stereo effect in VR. (Now would you be willing to sit 1 or 2h with the VIVE on your head to see a movie that is another question)
 
 ## References:
-* Custom PPSSPP
+* [Custom PPSSPP](https://github.com/llessieux/VRGateway/wiki/Custom-PPSSPP)
 
 * [DirectX11 HelloVR](https://github.com/JamesBear/directx11_hellovr)
 
