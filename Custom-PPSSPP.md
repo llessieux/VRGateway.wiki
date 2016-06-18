@@ -8,5 +8,6 @@ Date: 6/10/2016 4:37:07 PM
 Message:
 Merge pull request #8808 from unknownbrackets/reporting
 
-I am including the RawInput.cpp code I used to deal with the WM_CHAR message to propagate it properly.
+I have included the RawInput.cpp code in the PPSSPPPatch folder.
+I used it to deal with the WM_CHAR message to propagate it properly.
 It enables me to simulate key stroke from the other application.
